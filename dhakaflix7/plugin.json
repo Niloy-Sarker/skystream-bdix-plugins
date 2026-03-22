@@ -3,7 +3,7 @@
   "name": "DhakaFlix7",
   "version": 1,
   "baseUrl": "http://172.16.50.7",
-  "description": "DhakaFlix 7 Provider (BDIX) - Movies",
+  "description": "DhakaFlix 7 Provider (BDIX)",
   "authors": [
     "Niloy"
   ],
