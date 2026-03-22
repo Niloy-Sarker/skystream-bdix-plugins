@@ -35,3 +35,4 @@ After you have installed your plugins, you need to toggle the providers to see c
 ## Available Plugins
 
 1. DhakaFlix
+
