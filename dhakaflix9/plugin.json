@@ -1,0 +1,16 @@
+{
+  "packageName": "com.niloy.bdixplugins.dhakaflix9",
+  "name": "DhakaFlix9",
+  "version": 1,
+  "baseUrl": "http://172.16.50.9",
+  "description": "DhakaFlix 9 Provider (BDIX)",
+  "authors": [
+    "Niloy"
+  ],
+  "languages": [
+    "en", "hi"
+  ],
+  "categories": [
+    "Others", "Anime"
+  ]
+}

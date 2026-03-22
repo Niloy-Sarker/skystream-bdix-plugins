@@ -1,0 +1,16 @@
+{
+  "packageName": "com.niloy.bdixplugins.dhakaflix",
+  "name": "DhakaFlix",
+  "version": 1,
+  "baseUrl": "http://172.16.50.14",
+  "description": "DhakaFlix plugin (Sky Gen 2)",
+  "authors": [
+    "Niloy"
+  ],
+  "languages": [
+    "en"
+  ],
+  "categories": [
+    "movies", "tvseries", "Anime"
+  ]
+}

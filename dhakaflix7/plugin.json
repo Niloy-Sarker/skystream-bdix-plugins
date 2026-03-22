@@ -1,0 +1,16 @@
+{
+  "packageName": "com.niloy.bdixplugins.dhakaflix7",
+  "name": "DhakaFlix7",
+  "version": 1,
+  "baseUrl": "http://172.16.50.7",
+  "description": "DhakaFlix 7 Provider (BDIX) - Movies",
+  "authors": [
+    "Niloy"
+  ],
+  "languages": [
+    "en", "hi", "ta", "bn"
+  ],
+  "categories": [
+    "movies"
+  ]
+}

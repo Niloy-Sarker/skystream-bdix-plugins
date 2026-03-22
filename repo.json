@@ -1,0 +1,9 @@
+{
+  "name": "Skystream-BDIX-Plugins",
+  "packageName": "com.niloy.bdixplugins",
+  "description": "SkyStream plugins repository",
+  "manifestVersion": 1,
+  "pluginLists": [
+    "https://raw.githubusercontent.com/Niloy-Sarker/skystream-bdix-plugins/main/dist/plugins.json"
+  ]
+}
