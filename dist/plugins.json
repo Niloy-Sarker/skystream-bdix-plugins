@@ -1,0 +1,78 @@
+[
+  {
+    "packageName": "com.niloy.bdixplugins.dhakaflix",
+    "name": "DhakaFlix",
+    "version": 1,
+    "baseUrl": "http://172.16.50.14",
+    "description": "DhakaFlix14 plugin (BDIX)",
+    "authors": [
+      "Niloy"
+    ],
+    "languages": [
+      "en"
+    ],
+    "categories": [
+      "movies",
+      "tvseries",
+      "Anime"
+    ],
+    "url": "https://raw.githubusercontent.com/Niloy-Sarker/skystream-bdix-plugins/main/dist/com.niloy.bdixplugins.dhakaflix.sky"
+  },
+  {
+    "packageName": "com.niloy.bdixplugins.dhakaflix12",
+    "name": "DhakaFlix12",
+    "version": 1,
+    "baseUrl": "http://172.16.50.12",
+    "description": "DhakaFlix 12 Provider (BDIX)",
+    "authors": [
+      "Niloy"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "categories": [
+      "tvseries"
+    ],
+    "url": "https://raw.githubusercontent.com/Niloy-Sarker/skystream-bdix-plugins/main/dist/com.niloy.bdixplugins.dhakaflix12.sky"
+  },
+  {
+    "packageName": "com.niloy.bdixplugins.dhakaflix7",
+    "name": "DhakaFlix7",
+    "version": 1,
+    "baseUrl": "http://172.16.50.7",
+    "description": "DhakaFlix 7 Provider (BDIX)",
+    "authors": [
+      "Niloy"
+    ],
+    "languages": [
+      "en",
+      "hi",
+      "ta",
+      "bn"
+    ],
+    "categories": [
+      "movies"
+    ],
+    "url": "https://raw.githubusercontent.com/Niloy-Sarker/skystream-bdix-plugins/main/dist/com.niloy.bdixplugins.dhakaflix7.sky"
+  },
+  {
+    "packageName": "com.niloy.bdixplugins.dhakaflix9",
+    "name": "DhakaFlix9",
+    "version": 1,
+    "baseUrl": "http://172.16.50.9",
+    "description": "DhakaFlix 9 Provider (BDIX)",
+    "authors": [
+      "Niloy"
+    ],
+    "languages": [
+      "en",
+      "hi"
+    ],
+    "categories": [
+      "Others",
+      "Anime"
+    ],
+    "url": "https://raw.githubusercontent.com/Niloy-Sarker/skystream-bdix-plugins/main/dist/com.niloy.bdixplugins.dhakaflix9.sky"
+  }
+]
